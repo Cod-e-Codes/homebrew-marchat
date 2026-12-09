@@ -1,28 +1,28 @@
 class Marchat < Formula
   desc "Terminal chat with WebSockets, optional E2E encryption, and plugins"
   homepage "https://github.com/Cod-e-Codes/marchat"
-  version "1.3.9"
+  version "1.3.10"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/Cod-e-Codes/marchat/releases/download/v1.3.9/marchat-v1.3.9-darwin-arm64.zip"
-      sha256 "b9eb28756d86a186b975b7356bff36ff43eb9e8b2b194110942b8aa411527fd4"
+      url "https://github.com/Cod-e-Codes/marchat/releases/download/v1.3.10/marchat-v1.3.10-darwin-arm64.zip"
+      sha256 "c98d67856772b368ee10ba5e84c311145728ab9cf1094f6c42639451532556ed"
     end
     on_intel do
-      url "https://github.com/Cod-e-Codes/marchat/releases/download/v1.3.9/marchat-v1.3.9-darwin-amd64.zip"
-      sha256 "3b44ecd511d63bbc88ee1af0ab1a11bf8e8992f50ace53f6cf16d283ead1e395"
+      url "https://github.com/Cod-e-Codes/marchat/releases/download/v1.3.10/marchat-v1.3.10-darwin-amd64.zip"
+      sha256 "70074d8e4bea03b940c276de1234e863ae9f94a7d5e6312391d0d4f46b4f6d11"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Cod-e-Codes/marchat/releases/download/v1.3.9/marchat-v1.3.9-linux-arm64.zip"
-      sha256 "061930f00aba62090ce4c4dd5c2488c2656af8e5cab7725016656fb3155d2ee4"
+      url "https://github.com/Cod-e-Codes/marchat/releases/download/v1.3.10/marchat-v1.3.10-linux-arm64.zip"
+      sha256 "38d3c1ba494dae723f9f16857f9f1834d578fdc7022a0a8b65e1089a88f65435"
     end
     on_intel do
-      url "https://github.com/Cod-e-Codes/marchat/releases/download/v1.3.9/marchat-v1.3.9-linux-amd64.zip"
-      sha256 "f1c656772404c00316ee4b4192191448c1f1362c139c19f7ad6651b766608c21"
+      url "https://github.com/Cod-e-Codes/marchat/releases/download/v1.3.10/marchat-v1.3.10-linux-amd64.zip"
+      sha256 "9ee37cf4a2e9b06f37fb7663903bf9ba1d25fdd06fddd846447d0c59e61a3811"
     end
   end
 
